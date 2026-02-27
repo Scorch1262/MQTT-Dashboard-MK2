@@ -1,0 +1,261 @@
+Software Release: 
+
+ Funktionen (Software V1.6) [F]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen und Rollos
+- Anzeigefehler bei IOS 9 behoben
+- Geschwindigkeitsproblem behoben (Versucht)
+- Schalter Funktionieren
+- Slider Funktionieren
+- Diagramme Funktionieren 
+- Anzeige Funktionieren 
+
+
+
+ Funktionen (Software V1.5) [F]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen und Rollos
+- Anzeigefehler bei IOS 9 behoben
+- Schalter Funktionieren
+- Slider Funktionieren
+- Diagramme Funktionieren 
+- Anzeige Funktionieren 
+
+
+ Funktionen (Software V1.4) [A]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen und Rollos
+- Anzeigefehler bei IOS 9 behoben (Versuch)
+
+
+ Funktionen (Software V1.3) [F]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen und Rollos
+- Schalter Funktionieren
+- Slider Funktionieren
+- Diagramme Funktionieren 
+- Anzeige Funktionieren 
+
+
+ Funktionen (Software V1.2) [F]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen und Rollos
+- Schalter Funktionieren
+- Slider Funktionieren
+- Diagramme Funktionieren 
+
+
+ Funktionen (Software V1.1) [A]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+- Slider Option bei Lampen
+ - Funktioniert nicht
+
+
+ Funktionen (Software V1.0) [F]:
+- Erstellen einer Webseite (Dunken Grau)
+- Dialog mit Abfrage der Broker IP-Adresse nur beim ersten öffnen der Beseite nach start des Python Programms
+- Unten Rechts Schaltfläche mit +
+ - Dialog zur Auswahl der verfügbaren MQTT Topics
+  - Graphen anzeige
+   - Anzeige von Graphen der Werte der jeweils ausgewählten MQTT Topics
+   - Anzeige von Werten aus Maximal 12h, 24h, 48h
+   - Automatische aktualisierung der Graphne bei neuen Werten im MQTT Topic
+   - Automtisch anpassende Y-Achse
+   - Zufällige Farben für die Graphen
+   - Uhrzeit soll im 24h System angegeben werden 
+   - Die Uhrzeit in den Graphen soll minmal im Minuten Schritten angezeigt werden, unabhängig von der häufigkeit der Werte
+   - Einzelne Angezeigte Grahpen können wieder aus der Anzeige gelöscht werden 
+   - Anzeige von mehereren Graphen in einem Diagramm
+   - Vergabe von einem Namen für jedes Diagramm
+  - Schaltflächen anzeige
+   - Anzeige von Maximal 4 Schaltflächen in einer Zeile
+   - Vergabe von einem Namen für jede Schaltflächen 
+   - Auswahl eines Gerätetypen
+   - Anzeigefarbe wächslet je nach zustand des Topic Wertes
+   - Angabe jeweils für Payload von Aktiv und Inaktiv
+   - Ausgabe des jeweiligen Payload Wertes bei betätiges der Schaltfläche
+- Nach Neustart des Python Programms 
+ - Erneute MQTT Broker IP abfrage
+ - Alle Graphen gelöscht, müssen neu ausgewählt werden 
+ - Alle Schaltflächen gelöscht, müssen neu angelegt werden 
+- Dashboard ist unter localhost:5001 (http://<IP-Adresse>:5001) erreichbar 
+- Die eingestellten Graphen sollen nach dem neuladen der Webseite weiterhin angezeigt werden
+- Jeder PC mit Netzwerk soll die selben eingestellten Graphen angezeigt bekommen
+- Umwandlung mit PyInstaller statt auto-py-to-exe
+
+
+

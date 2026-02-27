@@ -1,0 +1,6 @@
+py -3.11 -m pip install flask
+py -3.11 -m pip install flask-socketio==5.3.6
+py -3.11 -m pip install python-socketio==5.11.1
+py -3.11 -m pip install python-engineio==4.8.2
+py -3.11 -m pip install paho-mqtt
+py -3.11 -m pip install pyinstaller
