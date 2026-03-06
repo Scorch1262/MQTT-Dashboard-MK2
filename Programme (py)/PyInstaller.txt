@@ -1,1 +1,1 @@
-pyinstaller --onefile --hidden-import=engineio.async_drivers.threading --hidden-import=flask_socketio --hidden-import=paho.mqtt.client --hidden-import=paho.mqtt.publish --hidden-import=paho mqtt_dashboard_v16.py
+pyinstaller --onefile --hidden-import=engineio.async_drivers.threading --hidden-import=flask_socketio --hidden-import=paho.mqtt.client --hidden-import=paho.mqtt.publish --hidden-import=paho mqtt_dashboard_v17.py

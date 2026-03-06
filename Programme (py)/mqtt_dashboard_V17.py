@@ -26,6 +26,23 @@ button_configs = {}   # button_id -> config dict
 button_states = {}    # topic -> current payload string
 last_emit = {}        # topic -> datetime  (Throttle: max 1 Emit/s pro Topic)
 MAX_HOURS = 48
+MAX_POINTS_STORED = 2000   # max. gespeicherte Punkte pro Topic
+MAX_POINTS_SEND   = 300    # max. Punkte pro Dataset beim Senden an Client
+
+def decimate(points, max_pts):
+    """Gleichmaessig ausduennen: aus 'points' max 'max_pts' Punkte auswaehlen."""
+    if len(points) <= max_pts:
+        return points
+    step = len(points) / float(max_pts)
+    result = []
+    i = 0.0
+    while int(i) < len(points):
+        result.append(points[int(i)])
+        i += step
+    # Letzten Punkt immer einschliessen
+    if result[-1] is not points[-1]:
+        result.append(points[-1])
+    return result
 
 # -----------------------
 # MQTT Callback
@@ -74,6 +91,9 @@ def on_mqtt_message(client, userdata, msg):
     topic_data[topic].append((now, value))
     cutoff = now - timedelta(hours=MAX_HOURS)
     topic_data[topic] = [(t, v) for t, v in topic_data[topic] if t >= cutoff]
+    # Speicher-Deckel: nie mehr als MAX_POINTS_STORED Punkte pro Topic
+    if len(topic_data[topic]) > MAX_POINTS_STORED:
+        topic_data[topic] = topic_data[topic][-MAX_POINTS_STORED:]
 
     # Throttle: maximal 1 Socket-Emit pro Topic pro Sekunde
     last = last_emit.get(topic)
@@ -128,12 +148,13 @@ def add_topics(data):
         color = "hsl(" + str(random.randint(0, 360)) + ",70%,50%)"
         active_charts[chart_id][topic] = color
         topic_data.setdefault(topic, [])
+        pts = decimate(topic_data[topic], MAX_POINTS_SEND)
         datasets.append({
             "topic": topic,
             "color": color,
             "data":  [
                 {"x": t.strftime("%Y-%m-%dT%H:%M:%S"), "y": v}
-                for t, v in topic_data[topic]
+                for t, v in pts
             ],
         })
 
@@ -246,12 +267,13 @@ def request_state():
     for chart_id, topics in list(active_charts.items()):
         datasets = []
         for topic, color in list(topics.items()):
+            pts = decimate(topic_data.get(topic, []), MAX_POINTS_SEND)
             datasets.append({
                 "topic": topic,
                 "color": color,
                 "data":  [
                     {"x": ts.strftime("%Y-%m-%dT%H:%M:%S"), "y": v}
-                    for ts, v in topic_data.get(topic, [])
+                    for ts, v in pts
                 ],
             })
         charts_state.append({
@@ -310,7 +332,7 @@ HTML = r"""
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>MQTT Dashboard V16</title>
+<title>MQTT Dashboard V17</title>
 <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js"></script>
@@ -761,7 +783,9 @@ label { display: block; margin-top: 10px; font-size: 13px; color: #aaa; }
 /* ================================================
    Globale Variablen  (ES5 / var)
    ================================================ */
-var socket = io();
+/* transports: polling zuerst, dann WebSocket-Upgrade --
+   verhindert Haengen auf iOS 9 beim WebSocket-Handshake */
+var socket = io({transports: ['polling', 'websocket']});
 var charts = {};
 var selectedRange = 24;
 var currentLampMode = 'schalter';  // 'schalter' | 'slider'
